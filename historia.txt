@@ -1,0 +1,15 @@
+    1  git clone https://github.com/Technologie-Internetu-2026/ti-cv01.git
+    2  ls
+    3  cd ti-cv01/
+    4  mkdir pieskovisko
+    5  mkdir projekt
+    6  cd pieskovisko/projekt/
+    7  mkdir css
+    8  mkdir img
+    9  vi poznamky.txt
+   10  vi index.html
+   11  ls
+   12  vi index.html
+   13  history > ~/pieskovisko/historia.txt
+   14  cd ..
+   15  history > historia.txt
