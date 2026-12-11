@@ -1,3 +1,0 @@
-Ales Jandera
-Téma semestrálneho projektu: predikčné analýzy
-Dnes som sa naučil vytvoriť HTML stránku so samostatným CSS.
